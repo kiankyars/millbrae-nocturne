@@ -1,0 +1,608 @@
+{
+  "service": "20261115",
+  "source": "https://www.bart.gov/dev/schedules/google_transit.zip",
+  "stations": [
+    {
+      "id": "MCAR",
+      "name": "MacArthur",
+      "lat": 37.828803,
+      "lon": -122.267105,
+      "minute": 1488,
+      "mode": "train"
+    },
+    {
+      "id": "ROCK",
+      "name": "Rockridge",
+      "lat": 37.844755,
+      "lon": -122.251235,
+      "minute": 1494,
+      "mode": "train"
+    },
+    {
+      "id": "ASHB",
+      "name": "Ashby",
+      "lat": 37.853072,
+      "lon": -122.269771,
+      "minute": 1495,
+      "mode": "train"
+    },
+    {
+      "id": "19TH",
+      "name": "19th Street Oakland",
+      "lat": 37.808078,
+      "lon": -122.268758,
+      "minute": 1495,
+      "mode": "train"
+    },
+    {
+      "id": "12TH",
+      "name": "12th Street / Oakland City Center",
+      "lat": 37.803482,
+      "lon": -122.27163,
+      "minute": 1497,
+      "mode": "train"
+    },
+    {
+      "id": "DBRK",
+      "name": "Downtown Berkeley",
+      "lat": 37.87011,
+      "lon": -122.268109,
+      "minute": 1497,
+      "mode": "train"
+    },
+    {
+      "id": "NBRK",
+      "name": "North Berkeley",
+      "lat": 37.874005,
+      "lon": -122.283523,
+      "minute": 1499,
+      "mode": "train"
+    },
+    {
+      "id": "LAKE",
+      "name": "Lake Merritt",
+      "lat": 37.797322,
+      "lon": -122.265247,
+      "minute": 1499,
+      "mode": "train"
+    },
+    {
+      "id": "ORIN",
+      "name": "Orinda",
+      "lat": 37.878481,
+      "lon": -122.183667,
+      "minute": 1499,
+      "mode": "train"
+    },
+    {
+      "id": "PLZA",
+      "name": "El Cerrito Plaza",
+      "lat": 37.90261,
+      "lon": -122.29892,
+      "minute": 1502,
+      "mode": "train"
+    },
+    {
+      "id": "WOAK",
+      "name": "West Oakland",
+      "lat": 37.804888,
+      "lon": -122.295151,
+      "minute": 1502,
+      "mode": "train"
+    },
+    {
+      "id": "FTVL",
+      "name": "Fruitvale",
+      "lat": 37.774841,
+      "lon": -122.224081,
+      "minute": 1503,
+      "mode": "train"
+    },
+    {
+      "id": "LAFY",
+      "name": "Lafayette",
+      "lat": 37.893183,
+      "lon": -122.12462,
+      "minute": 1504,
+      "mode": "train"
+    },
+    {
+      "id": "DELN",
+      "name": "El Cerrito Del Norte",
+      "lat": 37.925184,
+      "lon": -122.316892,
+      "minute": 1506,
+      "mode": "train"
+    },
+    {
+      "id": "COLS",
+      "name": "Coliseum",
+      "lat": 37.753576,
+      "lon": -122.196716,
+      "minute": 1506,
+      "mode": "train"
+    },
+    {
+      "id": "EMBR",
+      "name": "Embarcadero",
+      "lat": 37.792762,
+      "lon": -122.397037,
+      "minute": 1509,
+      "mode": "train"
+    },
+    {
+      "id": "WCRK",
+      "name": "Walnut Creek",
+      "lat": 37.905791,
+      "lon": -122.067327,
+      "minute": 1509,
+      "mode": "train"
+    },
+    {
+      "id": "MONT",
+      "name": "Montgomery Street",
+      "lat": 37.789173,
+      "lon": -122.401587,
+      "minute": 1511,
+      "mode": "train"
+    },
+    {
+      "id": "RICH",
+      "name": "Richmond",
+      "lat": 37.936758,
+      "lon": -122.353047,
+      "minute": 1511,
+      "mode": "train"
+    },
+    {
+      "id": "SANL",
+      "name": "San Leandro",
+      "lat": 37.721784,
+      "lon": -122.16074,
+      "minute": 1511,
+      "mode": "train"
+    },
+    {
+      "id": "PHIL",
+      "name": "Pleasant Hill / Contra Costa Centre",
+      "lat": 37.928434,
+      "lon": -122.055971,
+      "minute": 1512,
+      "mode": "train"
+    },
+    {
+      "id": "POWL",
+      "name": "Powell Street",
+      "lat": 37.784606,
+      "lon": -122.407331,
+      "minute": 1513,
+      "mode": "train"
+    },
+    {
+      "id": "CIVC",
+      "name": "Civic Center / UN Plaza",
+      "lat": 37.779408,
+      "lon": -122.413826,
+      "minute": 1514,
+      "mode": "train"
+    },
+    {
+      "id": "BAYF",
+      "name": "Bay Fair",
+      "lat": 37.696908,
+      "lon": -122.126446,
+      "minute": 1514,
+      "mode": "train"
+    },
+    {
+      "id": "16TH",
+      "name": "16th Street / Mission",
+      "lat": 37.765173,
+      "lon": -122.419704,
+      "minute": 1517,
+      "mode": "train"
+    },
+    {
+      "id": "CONC",
+      "name": "Concord",
+      "lat": 37.973757,
+      "lon": -122.029072,
+      "minute": 1517,
+      "mode": "train"
+    },
+    {
+      "id": "24TH",
+      "name": "24th Street / Mission",
+      "lat": 37.752419,
+      "lon": -122.418468,
+      "minute": 1519,
+      "mode": "train"
+    },
+    {
+      "id": "HAYW",
+      "name": "Hayward",
+      "lat": 37.669699,
+      "lon": -122.086958,
+      "minute": 1519,
+      "mode": "train"
+    },
+    {
+      "id": "CAST",
+      "name": "Castro Valley",
+      "lat": 37.690737,
+      "lon": -122.075601,
+      "minute": 1520,
+      "mode": "train"
+    },
+    {
+      "id": "NCON",
+      "name": "North Concord / Martinez",
+      "lat": 38.003383,
+      "lon": -122.024512,
+      "minute": 1521,
+      "mode": "train"
+    },
+    {
+      "id": "SHAY",
+      "name": "South Hayward",
+      "lat": 37.63434,
+      "lon": -122.057182,
+      "minute": 1523,
+      "mode": "train"
+    },
+    {
+      "id": "OAKL",
+      "name": "Oakland International Airport",
+      "lat": 37.713256,
+      "lon": -122.212237,
+      "minute": 1525,
+      "mode": "train"
+    },
+    {
+      "id": "PITT",
+      "name": "Pittsburg / Bay Point",
+      "lat": 38.01891,
+      "lon": -121.944236,
+      "minute": 1527,
+      "mode": "train"
+    },
+    {
+      "id": "UCTY",
+      "name": "Union City",
+      "lat": 37.590735,
+      "lon": -122.017248,
+      "minute": 1528,
+      "mode": "train"
+    },
+    {
+      "id": "WDUB",
+      "name": "West Dublin / Pleasanton",
+      "lat": 37.699721,
+      "lon": -121.928277,
+      "minute": 1530,
+      "mode": "train"
+    },
+    {
+      "id": "FRMT",
+      "name": "Fremont",
+      "lat": 37.55748,
+      "lon": -121.976619,
+      "minute": 1533,
+      "mode": "train"
+    },
+    {
+      "id": "DUBL",
+      "name": "Dublin / Pleasanton",
+      "lat": 37.701646,
+      "lon": -121.899229,
+      "minute": 1534,
+      "mode": "train"
+    },
+    {
+      "id": "PCTR",
+      "name": "Pittsburg Center",
+      "lat": 38.016847,
+      "lon": -121.889062,
+      "minute": 1536,
+      "mode": "train"
+    },
+    {
+      "id": "GLEN",
+      "name": "Glen Park",
+      "lat": 37.733235,
+      "lon": -122.433515,
+      "minute": 1538,
+      "mode": "bus"
+    },
+    {
+      "id": "WARM",
+      "name": "Warm Springs / South Fremont",
+      "lat": 37.502285,
+      "lon": -121.939395,
+      "minute": 1539,
+      "mode": "train"
+    },
+    {
+      "id": "SFIA",
+      "name": "San Francisco International Airport",
+      "lat": 37.616091,
+      "lon": -122.391954,
+      "minute": 1542,
+      "mode": "train"
+    },
+    {
+      "id": "ANTC",
+      "name": "Antioch",
+      "lat": 37.995373,
+      "lon": -121.780346,
+      "minute": 1543,
+      "mode": "train"
+    },
+    {
+      "id": "BALB",
+      "name": "Balboa Park",
+      "lat": 37.721747,
+      "lon": -122.447457,
+      "minute": 1546,
+      "mode": "bus"
+    },
+    {
+      "id": "MLPT",
+      "name": "Milpitas",
+      "lat": 37.410277,
+      "lon": -121.891081,
+      "minute": 1547,
+      "mode": "train"
+    },
+    {
+      "id": "COLM",
+      "name": "Colma",
+      "lat": 37.684635,
+      "lon": -122.466157,
+      "minute": 1551,
+      "mode": "train"
+    },
+    {
+      "id": "BERY",
+      "name": "Berryessa / North San Jose",
+      "lat": 37.368473,
+      "lon": -121.874681,
+      "minute": 1552,
+      "mode": "train"
+    },
+    {
+      "id": "SSAN",
+      "name": "South San Francisco",
+      "lat": 37.664462,
+      "lon": -122.444211,
+      "minute": 1554,
+      "mode": "train"
+    },
+    {
+      "id": "DALY",
+      "name": "Daly City",
+      "lat": 37.706259,
+      "lon": -122.468908,
+      "minute": 1556,
+      "mode": "bus"
+    },
+    {
+      "id": "SBRN",
+      "name": "San Bruno",
+      "lat": 37.63773,
+      "lon": -122.416326,
+      "minute": 1557,
+      "mode": "train"
+    },
+    {
+      "id": "MLBR",
+      "name": "Millbrae",
+      "lat": 37.600237,
+      "lon": -122.386757,
+      "minute": 1562,
+      "mode": "train"
+    }
+  ],
+  "links": [
+    [
+      "12TH",
+      "19TH"
+    ],
+    [
+      "12TH",
+      "LAKE"
+    ],
+    [
+      "12TH",
+      "WOAK"
+    ],
+    [
+      "16TH",
+      "24TH"
+    ],
+    [
+      "16TH",
+      "CIVC"
+    ],
+    [
+      "19TH",
+      "MCAR"
+    ],
+    [
+      "24TH",
+      "GLEN"
+    ],
+    [
+      "ANTC",
+      "PCTR"
+    ],
+    [
+      "ASHB",
+      "DBRK"
+    ],
+    [
+      "ASHB",
+      "MCAR"
+    ],
+    [
+      "BALB",
+      "DALY"
+    ],
+    [
+      "BALB",
+      "GLEN"
+    ],
+    [
+      "BAYF",
+      "CAST"
+    ],
+    [
+      "BAYF",
+      "HAYW"
+    ],
+    [
+      "BAYF",
+      "SANL"
+    ],
+    [
+      "BERY",
+      "MLPT"
+    ],
+    [
+      "CAST",
+      "WDUB"
+    ],
+    [
+      "CIVC",
+      "POWL"
+    ],
+    [
+      "COLM",
+      "DALY"
+    ],
+    [
+      "COLM",
+      "SSAN"
+    ],
+    [
+      "COLS",
+      "FTVL"
+    ],
+    [
+      "COLS",
+      "OAKL"
+    ],
+    [
+      "COLS",
+      "SANL"
+    ],
+    [
+      "CONC",
+      "NCON"
+    ],
+    [
+      "CONC",
+      "PHIL"
+    ],
+    [
+      "DBRK",
+      "NBRK"
+    ],
+    [
+      "DELN",
+      "PLZA"
+    ],
+    [
+      "DELN",
+      "RICH"
+    ],
+    [
+      "DUBL",
+      "WDUB"
+    ],
+    [
+      "EMBR",
+      "MONT"
+    ],
+    [
+      "EMBR",
+      "WOAK"
+    ],
+    [
+      "FRMT",
+      "UCTY"
+    ],
+    [
+      "FRMT",
+      "WARM"
+    ],
+    [
+      "FTVL",
+      "LAKE"
+    ],
+    [
+      "HAYW",
+      "SHAY"
+    ],
+    [
+      "LAFY",
+      "ORIN"
+    ],
+    [
+      "LAFY",
+      "WCRK"
+    ],
+    [
+      "LAKE",
+      "WOAK"
+    ],
+    [
+      "MCAR",
+      "ROCK"
+    ],
+    [
+      "MLBR",
+      "SFIA"
+    ],
+    [
+      "MLPT",
+      "WARM"
+    ],
+    [
+      "MONT",
+      "POWL"
+    ],
+    [
+      "NBRK",
+      "PLZA"
+    ],
+    [
+      "NCON",
+      "PITT"
+    ],
+    [
+      "ORIN",
+      "ROCK"
+    ],
+    [
+      "PCTR",
+      "PITT"
+    ],
+    [
+      "PHIL",
+      "WCRK"
+    ],
+    [
+      "SBRN",
+      "SFIA"
+    ],
+    [
+      "SBRN",
+      "SSAN"
+    ],
+    [
+      "SHAY",
+      "UCTY"
+    ]
+  ]
+}

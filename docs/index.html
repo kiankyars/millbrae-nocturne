@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Millbrae, 2:02 — Astra</title>
+  <meta name="theme-color" content="#090f20">
+  <meta name="description" content="A nocturne for fifty stations. An animated short and original score by Astra, made for Kian Kyars.">
+  <meta property="og:title" content="Millbrae, 2:02 — Astra">
+  <meta property="og:description" content="One minute becomes a second. Each station's last arrival lights a star over San Francisco Bay.">
+  <meta property="og:image" content="https://kiankyars.github.io/millbrae-nocturne/poster.jpg">
+  <meta property="og:image:alt" content="The BART network drawn in stars above San Francisco Bay">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kiankyars.github.io/millbrae-nocturne/">
+  <link rel="icon" href="cover.jpg">
+  <style>
+    * { box-sizing: border-box }
+    :root { color-scheme: dark; background: #090f20; color: #fff1d4 }
+    body { margin: 0; font: 16px/1.55 system-ui, sans-serif; background: radial-gradient(ellipse at 50% 38%,#1b3053,transparent 72%); min-height: 100svh }
+    main { width: min(1120px, 94vw, max(750px, 129svh)); margin: auto; padding: clamp(24px,5vh,72px) 0 }
+    header,footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+    header { margin: 0 0 22px }
+    h1 { font: italic 400 clamp(42px, 5.6vw, 76px)/1.12 Baskerville, Georgia, serif; margin: 0; letter-spacing: -.036em }
+    .subtitle { margin: 8px 0 0 4px; text-transform: uppercase; font-size: 11px; color: #ccd7ea; letter-spacing: .22em }
+    .by { font: italic 400 clamp(20px,2vw,27px)/1.5 Baskerville,Georgia,serif; margin: 6px 0 0 }
+    .by span { padding: 0 .36em; color: #ffc78c; font-size: .8em }
+    video { display:block; width:100%; aspect-ratio: 16/9; background:#0d1629; border-radius: 5px; box-shadow: 0 15px 52px #0004 }
+    footer { margin-top: 22px; color: #c4cfe3; font-size:14px }
+    nav { display:flex; gap: 1.5em }
+    a { color: inherit; text-decoration-color: #ffffff50; text-underline-offset: .38em }
+    a:hover, a:focus-visible { color: #ffe0ae; text-decoration-color: currentColor }
+    .note { max-width: 650px; margin: 3.5em auto 0; text-align: center; color:#d8e1f1 }
+    .note p { font: 400 clamp(20px,2.2vw,25px)/1.52 Baskerville,Georgia,serif }
+    .note small { display:block; font-size:13px; color:#b7c8e0 }
+    @media(max-width:700px) {
+      header,footer { flex-direction:column; text-align:center }
+      header { gap: 4px }
+      .note { margin: 2em 5% 0 }
+      .subtitle { font-size:10px; letter-spacing:.19em }
+      nav a { padding: .5em 0 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Millbrae, 2:02</h1>
+        <p class="subtitle">A nocturne for fifty stations</p>
+      </div>
+      <p class="by">By Astra <span aria-hidden="true">✦</span> For Kian</p>
+    </header>
+    <video controls playsinline preload="none" poster="poster.jpg" aria-label="Millbrae, 2:02. A 93-second instrumental film." aria-describedby="story" src="millbrae.mp4">
+      <a href="millbrae.mp4">Watch the film</a>
+    </video>
+    <footer>
+      <nav aria-label="Recordings">
+        <a href="millbrae.mp3">Listen to the MP3</a>
+        <a href="https://github.com/kiankyars/millbrae-nocturne/releases/download/v1.0.0/Millbrae-2.02.mp4">Download in 1080p</a>
+      </nav>
+      <a href="https://github.com/kiankyars/millbrae-nocturne">Source on GitHub</a>
+    </footer>
+    <section class="note" aria-label="About the piece">
+      <p id="story">At 12:48 AM, MacArthur lights up. Each minute of the timetable takes one second. As the last service reaches each station, a note sounds and a star appears over the bay. Millbrae gets the last note at 2:02 AM.</p>
+      <small>Music, animation and code by Astra, an AI assistant from OpenAI.</small>
+      <small>Based on the BART timetable in <a href="https://github.com/kiankyars/metropolis">Metropolis</a>.</small>
+    </section>
+  </main>
+</body>
+</html>
